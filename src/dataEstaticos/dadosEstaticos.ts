@@ -1,0 +1,242 @@
+import {HistoricoType, Manifestacao} from "@/services/sgf/type";
+
+/* Dados Page Acompanhamento */
+export const AcompanhamentoManifestacoes: Manifestacao[] = [
+    {
+        id: "MAN-001",
+        nomeCompleto: "João Manuel Silva Santos",
+        numDocumento: "123456789",
+        tipoDocumento: "Bilhete de Identidade",
+        nif: "987654321",
+        dataNascimento: "1985-03-15",
+        email: "joao.santos@email.com",
+        telemovel: "+238 991 2345",
+        habilitacao: "Licenciatura",
+        areaformacao: "Engenharia Informática",
+        especializacao: "Desenvolvimento de Software",
+        entidadeNome: "Centro de Formação Profissional da Praia",
+        entidadeNif: "123456789",
+        preferencias: [
+            {
+                familiaProfissional: "Tecnologias de Informação",
+                qualificacao: "Técnico de Informática",
+                modulo: "Programação",
+                unidadeFormativa: "Algoritmos",
+            },
+        ],
+        status: "Pendente",
+        dataSubmissao: "2026-01-15",
+        dataAtualizacao: "2026-01-15",
+    },
+    {
+        id: "MAN-002",
+        nomeCompleto: "Maria Helena Lopes Ferreira",
+        numDocumento: "987654321",
+        tipoDocumento: "Cartão de Cidadão",
+        nif: "123987456",
+        dataNascimento: "1990-07-22",
+        email: "maria.ferreira@email.com",
+        telemovel: "+238 992 3456",
+        habilitacao: "Mestrado",
+        areaformacao: "Gestão de Empresas",
+        especializacao: "Recursos Humanos",
+        entidadeNome: "Instituto de Emprego e Formação Profissional",
+        entidadeNif: "987123456",
+        preferencias: [
+            {
+                familiaProfissional: "Administração e Gestão",
+                qualificacao: "Recursos Humanos",
+                modulo: "Recrutamento e Seleção",
+                unidadeFormativa: "Técnicas de Entrevista",
+            },
+        ],
+        status: "Concluído",
+        dataSubmissao: "2026-01-10",
+        dataAtualizacao: "2026-01-20",
+    },
+    {
+        id: "MAN-003",
+        nomeCompleto: "Pedro António Gomes Ribeiro",
+        numDocumento: "456789123",
+        tipoDocumento: "Bilhete de Identidade",
+        nif: "456123789",
+        dataNascimento: "1988-11-30",
+        email: "pedro.ribeiro@email.com",
+        telemovel: "+238 993 4567",
+        habilitacao: "Bacharelato",
+        areaformacao: "Construção Civil",
+        especializacao: "Eletricidade",
+        entidadeNome: "Escola Técnica de São Vicente",
+        entidadeNif: "456789123",
+        preferencias: [
+            {
+                familiaProfissional: "Construção Civil",
+                qualificacao: "Eletricidade",
+                modulo: "Instalações Elétricas",
+                unidadeFormativa: "Quadros Elétricos",
+            },
+        ],
+        status: "Pendente",
+        dataSubmissao: "2026-01-18",
+        dataAtualizacao: "2026-01-18",
+    },
+    {
+        id: "MAN-004",
+        nomeCompleto: "Ana Cristina Mendes Tavares",
+        numDocumento: "789123456",
+        tipoDocumento: "Passaporte",
+        nif: "789456123",
+        dataNascimento: "1992-05-08",
+        email: "ana.tavares@email.com",
+        telemovel: "+238 994 5678",
+        habilitacao: "Licenciatura",
+        areaformacao: "Saúde",
+        especializacao: "Enfermagem",
+        entidadeNome: "Centro de Formação em Saúde",
+        entidadeNif: "789123456",
+        preferencias: [
+            {
+                familiaProfissional: "Saúde",
+                qualificacao: "Auxiliar de Saúde",
+                modulo: "Cuidados Básicos",
+                unidadeFormativa: "Primeiros Socorros",
+            },
+        ],
+        status: "Concluído",
+        dataSubmissao: "2026-01-05",
+        dataAtualizacao: "2026-01-25",
+    },
+    {
+        id: "MAN-005",
+        nomeCompleto: "Carlos Eduardo Lima Correia",
+        numDocumento: "321654987",
+        tipoDocumento: "Bilhete de Identidade",
+        nif: "321987654",
+        dataNascimento: "1995-09-12",
+        email: "carlos.correia@email.com",
+        telemovel: "+238 995 6789",
+        habilitacao: "Ensino Secundário",
+        areaformacao: "Hotelaria",
+        especializacao: "Cozinha",
+        entidadeNome: "Escola de Hotelaria e Turismo",
+        entidadeNif: "321654987",
+        preferencias: [
+            {
+                familiaProfissional: "Hotelaria e Turismo",
+                qualificacao: "Cozinha",
+                modulo: "Técnicas de Cozinha",
+                unidadeFormativa: "Pastelaria",
+            },
+        ],
+        status: "Pendente",
+        dataSubmissao: "2026-01-22",
+        dataAtualizacao: "2026-01-22",
+    },
+    {
+        id: "MAN-006",
+        nomeCompleto: "Sofia Raquel Neves Almeida",
+        numDocumento: "654987321",
+        tipoDocumento: "Cartão de Cidadão",
+        nif: "654321987",
+        dataNascimento: "1987-12-03",
+        email: "sofia.almeida@email.com",
+        telemovel: "+238 996 7890",
+        habilitacao: "Mestrado",
+        areaformacao: "Tecnologias de Informação",
+        especializacao: "Redes e Sistemas",
+        entidadeNome: "Centro de Formação Profissional da Praia",
+        entidadeNif: "123456789",
+        preferencias: [
+            {
+                familiaProfissional: "Tecnologias de Informação",
+                qualificacao: "Redes e Sistemas",
+                modulo: "Segurança Informática",
+                unidadeFormativa: "Firewall e VPN",
+            },
+        ],
+        status: "Concluído",
+        dataSubmissao: "2026-01-02",
+        dataAtualizacao: "2026-01-28",
+    },
+]
+/* FIM */
+
+/* Dados Page Historico de Formador */
+export const historico : HistoricoType[] = [
+    {
+        id: 1,
+        formacao: "Gestão de Equipas",
+        periodo: "Set 2025 - Nov 2025",
+        local: "Lisboa",
+        participantes: 25,
+        avaliacao: 4.8,
+    },
+    {
+        id: 2,
+        formacao: "Comunicação Eficaz",
+        periodo: "Jun 2025 - Ago 2025",
+        local: "Porto",
+        participantes: 30,
+        avaliacao: 4.9,
+    },
+    {
+        id: 3,
+        formacao: "Liderança Estratégica",
+        periodo: "Mar 2025 - Mai 2025",
+        local: "Online",
+        participantes: 45,
+        avaliacao: 4.7,
+    },
+    {
+        id: 4,
+        formacao: "Excel Avançado",
+        periodo: "Jan 2025 - Fev 2025",
+        local: "Coimbra",
+        participantes: 20,
+        avaliacao: 4.6,
+    },
+]
+/* FIM */
+
+/* Dados Page Preferencias do Formador */
+export const disponibilidade = [
+    { dia: "Segunda-feira", manha: true, tarde: true, noite: false },
+    { dia: "Terça-feira", manha: true, tarde: true, noite: true },
+    { dia: "Quarta-feira", manha: false, tarde: true, noite: true },
+    { dia: "Quinta-feira", manha: true, tarde: true, noite: false },
+    { dia: "Sexta-feira", manha: true, tarde: false, noite: false },
+    { dia: "Sábado", manha: true, tarde: false, noite: false },
+]
+
+export const areasFormacao = [
+    "Gestão e Liderança",
+    "Comunicação",
+    "Tecnologias de Informação",
+    "Recursos Humanos",
+    "Finanças",
+    "Marketing Digital",
+    "Desenvolvimento Pessoal",
+    "Idiomas",
+]
+
+export const notification = [
+    {
+        id: 1,
+        title: 'Novas oportunidades',
+        description: 'Receber alertas de novas formações',
+        checked: true,
+    },
+    {
+        id: 2,
+        title: 'Avaliações recebidas',
+        description: 'Notificar quando receber avaliações',
+        checked: true,
+    },
+    {
+        id: 3,
+        title: 'Resumo semanal',
+        description: 'Relatório semanal de atividades',
+        checked: false,
+    },
+]
+/* FIM */
